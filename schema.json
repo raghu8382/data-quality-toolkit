@@ -1,0 +1,24 @@
+{
+  "columns": {
+    "order_id": {
+      "required": true,
+      "unique": true
+    },
+    "date": {
+      "required": true,
+      "type": "date"
+    },
+    "amount": {
+      "type": "number",
+      "min": 0,
+      "required": true
+    },
+    "status": {
+      "allowed": [
+        "paid",
+        "pending",
+        "cancelled"
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+order_id,date,amount,status
+A1,2026-01-01,120,paid
+A2,2026-01-02,40,pending
+A3,2026-01-03,75,paid
